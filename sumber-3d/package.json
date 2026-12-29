@@ -1,0 +1,8 @@
+{
+  "name": "aksen-3d",
+  "private": true,
+  "scripts": {
+    "build": "esbuild entry3d.js --bundle --minify --format=iife --target=es2020 --legal-comments=inline --outfile=../js/aksen-3d.js"
+  },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }
+}

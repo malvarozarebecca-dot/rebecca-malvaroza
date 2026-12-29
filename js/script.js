@@ -300,7 +300,7 @@
   function load3d(done) {
     file3d ||= new Promise((ok, no) => {
       const tag = document.createElement("script");
-      tag.src = "assets/crown.js";
+      tag.src = "js/aksen-3d.js";
       tag.onload = ok;
       tag.onerror = no;
       document.body.append(tag);
