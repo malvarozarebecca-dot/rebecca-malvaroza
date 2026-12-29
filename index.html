@@ -3,117 +3,81 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rebecca Malvaroza — Youth Leader, Cultural Ambassador & Management Scholar</title>
-  <meta
-    name="description"
-    content="Personal branding website of Rebecca Malvaroza — 100% Excellent Scholarship Management student at MNC University, Puteri Nusantara South Sumatra 2025, U-Report UNICEF Selected Creator, speaker, lead actor, and brand ambassador."
-  />
-  <meta property="og:title" content="Rebecca Malvaroza — Personal Branding" />
-  <meta
-    property="og:description"
-    content="Management Scholar (100% Scholarship) · Puteri Nusantara South Sumatra 2025 · Youth Leader · Content Creator · Brand Ambassador"
-  />
+  <title>Rebecca Malvaroza | Youth Leader, Cultural Ambassador &amp; Management Scholar</title>
+  <meta name="description" content="Personal website of Rebecca Malvaroza: 100% Excellent Scholarship Management student at MNC University, Puteri Nusantara South Sumatra 2025, U-Report UNICEF Selected Creator, speaker, lead actor, and brand ambassador." />
+  <meta property="og:title" content="Rebecca Malvaroza" />
+  <meta property="og:description" content="Management Scholar (100% Scholarship), Puteri Nusantara South Sumatra 2025, Youth Leader, Content Creator, Brand Ambassador" />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#7A1E2B" />
-
-  <!-- Editorial Typography: Cormorant Garamond + Plus Jakarta Sans -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-
+  <meta property="og:url" content="https://malvarozarebecca-dot.github.io/rebecca-malvaroza/" />
+  <meta property="og:image" content="https://malvarozarebecca-dot.github.io/rebecca-malvaroza/assets/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#7A4FCB" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Sticky Navigation -->
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#top" class="brand" aria-label="Rebecca Malvaroza Home">
-        <span class="brand-mark" aria-hidden="true">RM</span>
-        <span class="brand-text">
-          <span class="brand-name">Rebecca Malvaroza</span>
-          <span class="brand-sub">Personal Branding</span>
-        </span>
-      </a>
-
-      <nav aria-label="Primary navigation">
+      <a href="#top" class="brand">Rebecca Malvaroza</a>
+      <nav aria-label="Navigasi utama">
         <ul class="nav-links" id="navLinks">
           <li><a href="#about" data-nav="about">Tentang</a></li>
           <li><a href="#achievements" data-nav="achievements">Prestasi</a></li>
+          <li><a href="#gallery" data-nav="gallery">Galeri</a></li>
           <li><a href="#experience" data-nav="experience">Pengalaman</a></li>
           <li><a href="#media" data-nav="media">Media &amp; Film</a></li>
           <li><a href="#education" data-nav="education">Pendidikan</a></li>
+          <li><a href="#contact" data-nav="connect">Kolaborasi</a></li>
         </ul>
       </nav>
-
       <div class="nav-actions">
-        <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <div class="lang-toggle" role="group" aria-label="Bahasa">
           <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a href="#contact" class="btn btn-primary btn-sm" data-nav-cta="connect">Kolaborasi</a>
-        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
-          <span></span>
-          <span></span>
-        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span></button>
       </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#about" data-nav="about">Tentang</a>
+      <a href="#achievements" data-nav="achievements">Prestasi</a>
+      <a href="#gallery" data-nav="gallery">Galeri</a>
+      <a href="#experience" data-nav="experience">Pengalaman</a>
+      <a href="#media" data-nav="media">Media &amp; Film</a>
+      <a href="#education" data-nav="education">Pendidikan</a>
+      <a href="#contact" data-nav="connect">Kolaborasi</a>
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
-  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <a href="#about" data-nav="about">Tentang</a>
-    <a href="#achievements" data-nav="achievements">Prestasi</a>
-    <a href="#experience" data-nav="experience">Pengalaman</a>
-    <a href="#media" data-nav="media">Media &amp; Film</a>
-    <a href="#education" data-nav="education">Pendidikan</a>
-    <a href="#contact" data-nav="connect">Kolaborasi</a>
-    <div class="mobile-drawer-footer">
-      <div class="lang-toggle" role="group" aria-label="Language switcher mobile">
-        <button type="button" class="lang-btn active" data-lang="id">ID</button>
-        <button type="button" class="lang-btn" data-lang="en">EN</button>
-      </div>
-      <a href="https://wa.me/6285156562521" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">WhatsApp</a>
-    </div>
-  </div>
-
   <main id="top">
-    <!-- ================================================================
-         Hero Section
-         ================================================================ -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-badge reveal">
-            <span class="hero-badge-dot" aria-hidden="true"></span>
-            <span id="heroAvailability">Terbuka untuk Speaking · Brand Ambassador · MC &amp; Creative</span>
+    <section class="hero" id="hero">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="clouds" aria-hidden="true"><i></i><i></i></div>
+      <div class="hero-floor" aria-hidden="true"></div>
+      <div class="container hero-show">
+        <div class="arch">
+          <img class="hero-pic" src="assets/rebecca-portrait.jpg" alt="Rebecca Malvaroza mengenakan mahkota dan gaun putih" width="854" height="1280" fetchpriority="high" id="heroPortraitImg" />
+          <svg class="arch-frame" viewBox="0 0 400 500" aria-hidden="true">
+            <path class="arch-line" d="M22 504V200A178 178 0 0 1 378 200V504" />
+            <path class="arch-rim" d="M22 504V200A178 178 0 0 1 378 200V504" />
+            <path class="bulbs" pathLength="80" d="M22 500V200A178 178 0 0 1 378 200V500" />
+            <path class="bulbs bulbs-b" pathLength="80" d="M22 500V200A178 178 0 0 1 378 200V500" />
+          </svg>
+          <canvas class="accent accent-bow" data-accent="bow" aria-hidden="true"></canvas>
+        </div>
+        <h1 class="hero-title"><span>Rebecca</span> <span>Malvaroza</span></h1>
+        <canvas class="accent accent-star" data-accent="star" aria-hidden="true"></canvas>
+        <canvas class="accent accent-heart" data-accent="heart" aria-hidden="true"></canvas>
+        <canvas class="accent accent-gem" data-accent="gem" aria-hidden="true"></canvas>
+        <div class="hero-foot">
+          <p class="hero-bio lead" id="heroBio"></p>
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-gold" id="heroCtaSecondaryText">Ajak Kolaborasi</a>
+            <a href="#achievements" class="btn btn-line" id="heroCtaPrimaryText">Lihat Prestasi</a>
           </div>
-
-          <h1 class="hero-title reveal">
-            Rebecca
-            <span class="italic-accent">Malvaroza</span>
-          </h1>
-
-          <div class="hero-roles reveal" id="heroRoles"></div>
-
-          <p class="hero-bio reveal" id="heroBio"></p>
-
-          <div class="hero-cta-row reveal">
-            <a href="#achievements" class="btn btn-primary" id="heroCtaPrimary">
-              <span id="heroCtaPrimaryText">Lihat Prestasi</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14"></path>
-                <path d="m13 5 7 7-7 7"></path>
-              </svg>
-            </a>
-            <a href="#contact" class="btn btn-secondary" id="heroCtaSecondaryText">Ajak Kolaborasi</a>
-          </div>
-
-          <div class="hero-social reveal">
-            <span class="hero-social-label" id="heroSocialLabel">Terhubung</span>
-            <div class="social-links">
+          <div class="social-links">
               <a
                 href="https://www.instagram.com/rebecca_malvaroza/"
                 target="_blank"
@@ -158,7 +122,7 @@
               </a>
 
               <a
-                href="mailto:malvarozrebecca@gmail.com"
+                href="mailto:malvarozarebecca@gmail.com"
                 class="social-pill"
                 aria-label="Email Rebecca Malvaroza"
               >
@@ -169,336 +133,249 @@
                 <span>Email</span>
               </a>
             </div>
-          </div>
-        </div>
-
-        <!-- Portrait Column -->
-        <div class="hero-visual reveal">
-          <div class="portrait-frame">
-            <div class="portrait-inner">
-              <!-- Real portrait image (falls back gracefully to monogram card if absent) -->
-              <img
-                src="assets/rebecca-portrait.jpg"
-                alt="Portrait of Rebecca Malvaroza"
-                class="portrait-img"
-                id="heroPortraitImg"
-              />
-              <div class="portrait-caption-overlay" aria-hidden="true">
-                <div class="portrait-caption-name">Rebecca Malvaroza</div>
-                <div class="portrait-caption-sub">South Sumatera · Jakarta</div>
-              </div>
-
-              <!-- Intentional Luxury Editorial Monogram Fallback -->
-              <div class="portrait-monogram" id="portraitMonogram" aria-hidden="true">
-                <svg class="portrait-songket" viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <pattern id="songketGrid" width="44" height="44" patternUnits="userSpaceOnUse">
-                    <path d="M22 2 L42 22 L22 42 L2 22 Z" stroke="#D4B475" stroke-width="1" />
-                    <path d="M22 12 L32 22 L22 32 L12 22 Z" stroke="#D4B475" stroke-width="0.8" />
-                    <circle cx="22" cy="22" r="2" fill="#D4B475" />
-                  </pattern>
-                  <rect width="400" height="500" fill="url(#songketGrid)" />
-                </svg>
-
-                <div class="monogram-ring">
-                  <span class="monogram-letters">RM</span>
-                </div>
-                <div class="monogram-caption">Rebecca Malvaroza</div>
-                <div class="monogram-origin" id="monogramOrigin">South Sumatera · Jakarta</div>
-                <div class="monogram-note" id="monogramNote">Ganti foto: assets/rebecca-portrait.jpg</div>
-              </div>
-            </div>
-
-            <!-- Floating Stamps -->
-            <div class="hero-float-wrap" aria-hidden="true">
-              <div class="float-card top-right">
-                <div class="float-card-icon gold">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                    <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                  </svg>
-                </div>
-                <div>
-                  <div class="float-card-top" id="float1Top">Beasiswa 100%</div>
-                  <div class="float-card-main" id="float1Main">MNC University Excellent</div>
-                </div>
-              </div>
-
-              <div class="float-card bottom-left">
-                <div class="float-card-icon">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
-                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
-                    <path d="M4 22h16"></path>
-                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
-                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
-                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
-                  </svg>
-                </div>
-                <div>
-                  <div class="float-card-top" id="float2Top">Juara I Nasional</div>
-                  <div class="float-card-main" id="float2Main">U-Report UNICEF Creator</div>
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
+      <svg class="drape drape-l" viewBox="0 0 300 900" preserveAspectRatio="none" aria-hidden="true">
+        <path class="drape-body" d="M-6 -6H300C292 250 214 452 84 566C122 660 138 780 130 906H-6Z" />
+        <path class="drape-fold" d="M52 0C52 260 44 440 30 560M118 0C114 250 84 444 44 562M186 0C176 250 124 444 58 564M248 0C236 240 160 442 72 566M34 592C44 690 44 800 38 900M58 592C80 690 88 800 82 900" />
+        <path class="drape-tie" d="M-6 552C30 560 62 562 92 552L98 588C64 600 28 600 -6 592Z" />
+      </svg>
+      <svg class="drape drape-r" viewBox="0 0 300 900" preserveAspectRatio="none" aria-hidden="true">
+        <path class="drape-body" d="M-6 -6H300C292 250 214 452 84 566C122 660 138 780 130 906H-6Z" />
+        <path class="drape-fold" d="M52 0C52 260 44 440 30 560M118 0C114 250 84 444 44 562M186 0C176 250 124 444 58 564M248 0C236 240 160 442 72 566M34 592C44 690 44 800 38 900M58 592C80 690 88 800 82 900" />
+        <path class="drape-tie" d="M-6 552C30 560 62 562 92 552L98 588C64 600 28 600 -6 592Z" />
+      </svg>
+      <svg class="valance" aria-hidden="true">
+        <defs><pattern id="swag" width="132" height="84" patternUnits="userSpaceOnUse">
+          <path class="swag-body" d="M0 -4H132V26A66 48 0 0 1 0 26Z" />
+          <path class="swag-fold" d="M22 -4C24 24 42 46 66 48M110 -4C108 24 90 46 66 48M44 -4C46 14 54 24 66 26M88 -4C86 14 78 24 66 26" />
+          <circle class="swag-bead" cx="0" cy="34" r="9" /><circle class="swag-bead" cx="132" cy="34" r="9" />
+        </pattern></defs>
+        <rect width="100%" height="84" fill="url(#swag)" />
+      </svg>
+      <div class="shut shut-l" aria-hidden="true"></div>
+      <div class="shut shut-r" aria-hidden="true"></div>
     </section>
 
-    <!-- ================================================================
-         Impact Highlights Band
-         ================================================================ -->
-    <section class="impact-band" aria-label="Key highlights">
-      <div class="container">
-        <div class="impact-grid" id="impactGrid"></div>
-      </div>
+    <section aria-label="Ringkasan">
+      <dl class="tiles" id="impactGrid"></dl>
     </section>
 
-    <!-- ================================================================
-         About & Signature Pillars
-         ================================================================ -->
-    <section class="section" id="about">
+    <section class="section hello" id="about">
       <div class="container">
-        <div class="section-head reveal">
-          <div class="section-eyebrow" id="aboutEyebrow"></div>
-          <h2 class="section-title" id="aboutTitle"></h2>
-          <p class="section-subtitle" id="aboutSubtitle"></p>
-        </div>
-
         <div class="about-grid">
-          <div class="reveal">
+          <div class="about-side">
+            <h2 class="about-title" id="aboutTitle"></h2>
+            <div class="album">
+              <figure class="snap snap-a"><img src="assets/galeri/potret-sumsel.webp" alt="Rebecca dengan selempang Sumatera Selatan" width="534" height="711" loading="lazy" /></figure>
+              <figure class="snap snap-b"><img src="assets/galeri/konser-panggung.webp" alt="Rebecca bernyanyi di panggung" width="494" height="741" loading="lazy" /></figure>
+              <canvas class="accent accent-mic" data-accent="mic" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <div>
             <div class="about-story" id="aboutStory"></div>
             <blockquote class="about-quote" id="aboutQuote"></blockquote>
           </div>
-
-          <div class="pillars-stack reveal" id="pillarsStack"></div>
         </div>
+        <div class="pillars" id="pillarsStack"></div>
+        <div class="skills">
+          <div><h3 id="softSkillsTitle"></h3><ul id="softSkillsList"></ul></div>
+          <div><h3 id="hardSkillsTitle"></h3><ul id="hardSkillsList"></ul></div>
+        </div>
+      </div>
+    </section>
 
-        <div class="skills-panel reveal">
-          <div>
-            <h3 class="skills-group-title" id="softSkillsTitle">Soft Skills</h3>
-            <div class="tag-cloud" id="softSkillsList"></div>
+    <section class="section sky" id="journey">
+      <div class="container">
+        <div class="head">
+          <h2 id="jourTitle"></h2>
+          <p class="lead" id="jourLead"></p>
+        </div>
+        <div class="road" id="road">
+          <span class="road-line" aria-hidden="true"></span>
+          <canvas class="accent accent-plane" data-accent="plane" aria-hidden="true"></canvas>
+          <ol class="stops" id="journeyList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stage" id="achievements">
+      <div class="container">
+        <div class="head">
+          <h2 id="achTitle"></h2>
+          <p class="lead" id="crownIntro"></p>
+        </div>
+        <div class="crown" id="crownBox">
+          <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="assets/crown.webp" alt="" class="crown-still" id="crownStill" width="1200" height="720" loading="lazy" />
+          <canvas id="crownCanvas" role="img" hidden></canvas>
+          <p class="crown-label" id="crownLabel" aria-live="polite"></p>
+        </div>
+        <div class="crown-tools">
+          <button type="button" class="tool" id="crownLeft"></button>
+          <button type="button" class="tool" id="crownPlay"></button>
+          <button type="button" class="tool" id="crownRight"></button>
+        </div>
+        <div class="filter-bar" id="achFilters" role="group" aria-label="Filter prestasi"></div>
+        <p class="count" id="achCount" aria-live="polite"></p>
+        <ul class="award-grid" id="achievementsGrid"></ul>
+      </div>
+    </section>
+
+    <section class="section vault" id="cabinet">
+      <div class="container vault-grid">
+        <div class="vault-copy">
+          <h2 id="cabTitle"></h2>
+          <p class="lead" id="cabLead"></p>
+        </div>
+        <div class="cabinet">
+          <ul class="shelves" id="cabinetList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wall" id="gallery">
+      <div class="container">
+        <canvas class="accent accent-camera" data-accent="camera" aria-hidden="true"></canvas>
+        <h2 id="galTitle"></h2>
+        <p class="lead" id="galLead"></p>
+        <ul class="photos" id="galleryList"></ul>
+      </div>
+    </section>
+
+    <section class="section sun" id="experience">
+      <div class="container">
+        <div class="head">
+          <h2 id="expTitle"></h2>
+          <p class="lead" id="expSubtitle"></p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Kategori pengalaman">
+          <button type="button" class="chip active" data-exp-tab="brand" aria-pressed="true" id="tabBrandBtn"></button>
+          <button type="button" class="chip" data-exp-tab="org" aria-pressed="false" id="tabOrgBtn"></button>
+        </div>
+        <div class="exp-list" id="experienceGrid"></div>
+      </div>
+    </section>
+
+    <section class="section reef" id="media">
+      <div class="container">
+        <h2 class="visually-hidden" id="mediaTitle"></h2>
+        <canvas class="accent accent-clap" data-accent="clap" aria-hidden="true"></canvas>
+        <div id="mediaLead"></div>
+        <div class="media-rest" id="mediaGrid"></div>
+        <div class="tv">
+          <div class="tv-copy">
+            <canvas class="accent accent-tv" data-accent="tv" aria-hidden="true"></canvas>
+            <h3 id="tvTitle"></h3>
+            <p id="tvLead"></p>
           </div>
-          <div>
-            <h3 class="skills-group-title" id="hardSkillsTitle">Hard Skills &amp; Tools</h3>
-            <div class="tag-cloud" id="hardSkillsList"></div>
-          </div>
+          <ul class="tv-list" id="tvList"></ul>
+        </div>
+        <div class="topics">
+          <h3 id="topicsLabel"></h3>
+          <ul id="topicsList"></ul>
         </div>
       </div>
     </section>
 
-    <!-- ================================================================
-         Achievements & Honors Archive
-         ================================================================ -->
-    <section class="section section-alt" id="achievements">
+    <section class="section blush" id="education">
       <div class="container">
-        <div class="section-head section-head-split reveal">
-          <div>
-            <div class="section-eyebrow" id="achEyebrow"></div>
-            <h2 class="section-title" id="achTitle"></h2>
-            <p class="section-subtitle" id="achSubtitle"></p>
-          </div>
-        </div>
-
-        <div class="filter-bar reveal" id="achFilters" role="tablist" aria-label="Filter achievements"></div>
-        <p class="achievements-count" id="achCount" style="margin-top: 18px;"></p>
-
-        <div class="achievements-grid" id="achievementsGrid"></div>
+        <canvas class="accent accent-cap" data-accent="cap" aria-hidden="true"></canvas>
+        <h2 id="eduTitle"></h2>
+        <ol class="edu-list" id="educationTimeline"></ol>
       </div>
     </section>
 
-    <!-- ================================================================
-         Experience: Brand Ambassador & Organisational Leadership
-         ================================================================ -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="section-eyebrow" id="expEyebrow"></div>
-          <h2 class="section-title" id="expTitle"></h2>
-          <p class="section-subtitle" id="expSubtitle"></p>
-        </div>
-
-        <div class="exp-tabs reveal" role="tablist" aria-label="Experience categories">
-          <button type="button" class="exp-tab active" data-exp-tab="brand" role="tab" aria-selected="true" id="tabBrandBtn"></button>
-          <button type="button" class="exp-tab" data-exp-tab="org" role="tab" aria-selected="false" id="tabOrgBtn"></button>
-        </div>
-
-        <div class="exp-grid reveal" id="experienceGrid"></div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         Media, Film & Speaking Showcase
-         ================================================================ -->
-    <section class="section section-alt" id="media">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="section-eyebrow" id="mediaEyebrow"></div>
-          <h2 class="section-title" id="mediaTitle"></h2>
-          <p class="section-subtitle" id="mediaSubtitle"></p>
-        </div>
-
-        <div class="media-grid reveal" id="mediaGrid"></div>
-
-        <div class="topics-bar reveal">
-          <span class="topics-label" id="topicsLabel"></span>
-          <div class="tag-cloud" id="topicsList"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         Education Timeline
-         ================================================================ -->
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-head reveal">
-          <div class="section-eyebrow" id="eduEyebrow"></div>
-          <h2 class="section-title" id="eduTitle"></h2>
-          <p class="section-subtitle" id="eduSubtitle"></p>
-        </div>
-
-        <div class="timeline reveal" id="educationTimeline"></div>
-      </div>
-    </section>
-
-    <!-- ================================================================
-         Contact & Collaboration Section
-         ================================================================ -->
     <section class="contact-section" id="contact">
+      <div class="clouds" aria-hidden="true"><i></i><i></i><i></i></div>
       <div class="container">
         <div class="contact-grid">
-          <div class="reveal">
-            <div class="section-eyebrow light" id="contactEyebrow"></div>
-            <h2 class="contact-title" id="contactTitle"></h2>
-            <p class="contact-lead" id="contactLead"></p>
-
-            <div class="contact-cards">
-              <div class="contact-card">
-                <a href="mailto:malvarozrebecca@gmail.com" class="contact-card-left">
-                  <span class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                    </svg>
-                  </span>
-                  <span>
-                    <span class="contact-card-label" style="display:block;">Email</span>
-                    <span class="contact-card-val" style="display:block;">malvarozrebecca@gmail.com</span>
-                  </span>
-                </a>
-                <button type="button" class="copy-btn" data-copy="malvarozrebecca@gmail.com">Salin</button>
-              </div>
-
-              <div class="contact-card">
-                <a href="https://wa.me/6285156562521" target="_blank" rel="noopener noreferrer" class="contact-card-left">
-                  <span class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                    </svg>
-                  </span>
-                  <span>
-                    <span class="contact-card-label" style="display:block;">WhatsApp / Phone</span>
-                    <span class="contact-card-val" style="display:block;">+62 851-5656-2521</span>
-                  </span>
-                </a>
+          <div>
+            <h2 id="contactTitle"></h2>
+            <p class="lead contact-lead" id="contactLead"></p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:malvarozarebecca@gmail.com">malvarozarebecca@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="malvarozarebecca@gmail.com">Salin</button>
+              </li>
+              <li>
+                <span class="contact-label">WhatsApp</span>
+                <a href="https://wa.me/6285156562521" target="_blank" rel="noopener noreferrer">+62 851-5656-2521</a>
                 <button type="button" class="copy-btn" data-copy="+6285156562521">Salin</button>
-              </div>
-
-              <a href="https://www.instagram.com/rebecca_malvaroza/" target="_blank" rel="noopener noreferrer" class="contact-card">
-                <span class="contact-card-left">
-                  <span class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                    </svg>
-                  </span>
-                  <span>
-                    <span class="contact-card-label" style="display:block;">Instagram</span>
-                    <span class="contact-card-val" style="display:block;">@rebecca_malvaroza</span>
-                  </span>
-                </span>
-                <span class="copy-btn" aria-hidden="true">↗</span>
-              </a>
-
-              <a href="https://www.linkedin.com/in/rebecca-malvaroza-7601a8228" target="_blank" rel="noopener noreferrer" class="contact-card">
-                <span class="contact-card-left">
-                  <span class="contact-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                      <rect width="4" height="12" x="2" y="9"></rect>
-                      <circle cx="4" cy="4" r="2"></circle>
-                    </svg>
-                  </span>
-                  <span>
-                    <span class="contact-card-label" style="display:block;">LinkedIn</span>
-                    <span class="contact-card-val" style="display:block;">linkedin.com/in/rebecca-malvaroza</span>
-                  </span>
-                </span>
-                <span class="copy-btn" aria-hidden="true">↗</span>
-              </a>
+              </li>
+              <li>
+                <span class="contact-label">Instagram</span>
+                <a href="https://www.instagram.com/rebecca_malvaroza/" target="_blank" rel="noopener noreferrer">@rebecca_malvaroza</a>
+              </li>
+              <li>
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/rebecca-malvaroza-7601a8228" target="_blank" rel="noopener noreferrer">rebecca-malvaroza</a>
+              </li>
+            </ul>
+          </div>
+          <form class="inquiry" id="inquiryForm" novalidate>
+            <h3 id="formTitle"></h3>
+            <p id="formSub" class="form-sub"></p>
+            <label for="senderName" id="labelName"></label>
+            <input type="text" id="senderName" class="field" autocomplete="name" required />
+            <label for="collabTopic" id="labelTopic"></label>
+            <select id="collabTopic" class="field"></select>
+            <label for="senderMessage" id="labelMessage"></label>
+            <textarea id="senderMessage" class="field" rows="4" required></textarea>
+            <div class="form-actions">
+              <button type="button" class="btn btn-gold" id="sendWaBtn"></button>
+              <button type="button" class="btn btn-line" id="sendMailBtn"></button>
             </div>
-          </div>
-
-          <!-- Quick Inquiry Composer -->
-          <div class="inquiry-box reveal">
-            <h3 class="inquiry-title" id="formTitle">Kirim Pesan Cepat</h3>
-            <p class="inquiry-sub" id="formSub"></p>
-
-            <form id="inquiryForm" novalidate>
-              <div class="form-group">
-                <label class="form-label" for="senderName" id="labelName"></label>
-                <input type="text" id="senderName" class="form-control" autocomplete="name" required />
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="collabTopic" id="labelTopic"></label>
-                <select id="collabTopic" class="form-control"></select>
-              </div>
-
-              <div class="form-group">
-                <label class="form-label" for="senderMessage" id="labelMessage"></label>
-                <textarea id="senderMessage" class="form-control" required></textarea>
-              </div>
-
-              <div class="form-actions">
-                <button type="button" class="btn btn-gold" id="sendWaBtn"></button>
-                <button type="button" class="btn btn-ghost-light" id="sendMailBtn"></button>
-              </div>
-            </form>
-          </div>
+          </form>
         </div>
-
-        <footer class="footer">
-          <div>© <span id="yearNow"></span> Rebecca Malvaroza · South Sumatera &amp; Jakarta, Indonesia</div>
-          <div class="footer-links">
-            <button type="button" id="printCvBtn">Cetak / Simpan Ringkasan CV</button>
-            <a href="#top" id="backToTopLink">Kembali ke atas ↑</a>
-          </div>
-        </footer>
       </div>
     </section>
-  </main>
 
-  <!-- Achievement Detail Modal -->
-  <div class="modal-backdrop" id="awardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <section class="finale" id="finale">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="container finale-in">
+        <h2 id="finTitle"></h2>
+        <p class="lead" id="finLead"></p>
+        <div class="finale-cta">
+          <button type="button" class="btn btn-gold" id="clapBtn"></button>
+          <button type="button" class="btn btn-line" id="againBtn"></button>
+        </div>
+        <canvas class="accent accent-ampera" data-accent="ampera" aria-hidden="true"></canvas>
+      </div>
+      <div class="river" aria-hidden="true"></div>
+      <svg class="songket" aria-hidden="true">
+        <defs><pattern id="tenun" width="72" height="72" patternUnits="userSpaceOnUse">
+          <path class="sk-a" d="M36 4L68 36L36 68L4 36Z" /><path class="sk-b" d="M36 16L56 36L36 56L16 36Z" /><path class="sk-c" d="M36 27L45 36L36 45L27 36Z" />
+          <path class="sk-a" d="M0 -12L12 0L0 12L-12 0ZM72 -12L84 0L72 12L60 0ZM0 60L12 72L0 84L-12 72ZM72 60L84 72L72 84L60 72Z" />
+        </pattern></defs>
+        <rect width="100%" height="72" fill="url(#tenun)" />
+      </svg>
+      <div class="container">
+        <footer class="footer">
+          <p>© <span id="yearNow"></span> Rebecca Malvaroza, Jakarta</p>
+          <button type="button" id="printCvBtn">Cetak CV</button>
+          <a href="#top" id="backToTopLink">Kembali ke atas</a>
+        </footer>
+      </div>
+      <svg class="drape drape-l" viewBox="0 0 300 900" preserveAspectRatio="none" aria-hidden="true"><path class="drape-body" d="M-6 -6H300C292 250 214 452 84 566C122 660 138 780 130 906H-6Z" /><path class="drape-fold" d="M52 0C52 260 44 440 30 560M118 0C114 250 84 444 44 562M186 0C176 250 124 444 58 564M248 0C236 240 160 442 72 566M34 592C44 690 44 800 38 900M58 592C80 690 88 800 82 900" /><path class="drape-tie" d="M-6 552C30 560 62 562 92 552L98 588C64 600 28 600 -6 592Z" /></svg>
+      <svg class="drape drape-r" viewBox="0 0 300 900" preserveAspectRatio="none" aria-hidden="true"><path class="drape-body" d="M-6 -6H300C292 250 214 452 84 566C122 660 138 780 130 906H-6Z" /><path class="drape-fold" d="M52 0C52 260 44 440 30 560M118 0C114 250 84 444 44 562M186 0C176 250 124 444 58 564M248 0C236 240 160 442 72 566M34 592C44 690 44 800 38 900M58 592C80 690 88 800 82 900" /><path class="drape-tie" d="M-6 552C30 560 62 562 92 552L98 588C64 600 28 600 -6 592Z" /></svg>
+      <svg class="valance" aria-hidden="true"><rect width="100%" height="84" fill="url(#swag)" /></svg>
+    </section>
+  </main>
+  <div class="encore" id="encore" aria-hidden="true"><i></i><i></i></div>
+  <canvas class="confetti" id="confetti" aria-hidden="true" hidden></canvas>
+
+  <div class="modal-backdrop" id="awardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
     <div class="modal-panel">
-      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M18 6 6 18"></path>
-          <path d="m6 6 12 12"></path>
-        </svg>
-      </button>
-      <div class="modal-year" id="modalYear"></div>
+      <button type="button" class="modal-close" id="modalClose">Tutup</button>
+      <div id="modalPhoto"></div>
       <h3 class="modal-title" id="modalTitle"></h3>
-      <div class="modal-issuer" id="modalIssuer"></div>
-      <div class="modal-badges" id="modalBadges"></div>
+      <p class="modal-meta" id="modalMeta"></p>
       <p class="modal-desc" id="modalDesc"></p>
+      <a class="modal-link" id="modalLink" target="_blank" rel="noopener noreferrer" hidden></a>
     </div>
   </div>
-
-  <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data.js"></script>

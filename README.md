@@ -1,25 +1,35 @@
-# Rebecca Malvaroza — Personal Branding Website
+# Rebecca Malvaroza: Personal Website
 
-Website personal branding responsif dan bilingual (**ID / EN**) untuk **Rebecca Malvaroza**, dirancang dengan gaya *Warm Editorial Luxury × Modern Indonesian Cultural Heritage* (palet Ivory `#FAF7F2`, Deep Burgundy `#7A1E2B`, dan Antique Gold `#B68D40`).
+Website personal responsif dan bilingual (**ID / EN**) untuk **Rebecca Malvaroza**.
 
 ## Struktur File
-- `index.html` — Struktur semantik halaman & metadata SEO/OpenGraph
-- `styles.css` — Design system lengkap, responsif (mobile/tablet/desktop), animasi halus, dan style cetak CV (`@media print`)
-- `data.js` — Seluruh data CV (Prestasi, Pengalaman Brand Ambassador, Organisasi, Media & Film, Pendidikan, Skills) dalam Bahasa Indonesia & English
-- `script.js` — Interaktivitas (toggle ID/EN, filter prestasi + modal detail, tab pengalaman, copy kontak + toast, form kolaborasi ke WhatsApp/Email, scroll spy)
-- `assets/rebecca-portrait.jpg` — Foto potret Rebecca yang diekstrak dari CV PDF
+- `index.html`: struktur halaman dan metadata
+- `styles.css`: tata letak dan komponen
+- `tokens.css`: warna, font, ukuran, dan jarak (ganti tampilan dari sini)
+- `base.css`: aturan dasar
+- `data.js`: seluruh isi teks dalam Bahasa Indonesia dan English
+- `script.js`: ganti bahasa, filter prestasi, detail prestasi, salin kontak, form ke WhatsApp/Email
+- `assets/crown.js`: mahkota 3D dan aksen 3D (pita, bintang, hati, permata, mikrofon, clapperboard, topi wisuda), Three.js lisensi MIT, dimuat setelah halaman selesai terbuka
+- `assets/`: foto, font, ikon, dan gambar preview link
 
 ## Cara Membuka
-Cukup klik dua kali file `index.html` untuk membukanya langsung di browser (tanpa perlu install Node.js atau build step).
+Klik dua kali `index.html`.
 
-## Cara Ganti Foto dengan Foto HD / Photoshoot
-Untuk tampilan lebih maksimal, timpa file:
+## Cara Menambah Bukti Prestasi
+Di `data.js`, cari prestasinya di bagian `achievements`, lalu isi:
+```js
+photo: "assets/puteri-nusantara.jpg",
+link: "https://...",
 ```
-assets/rebecca-portrait.jpg
-```
-dengan foto potret resolusi tinggi (rasio vertikal `3:4` atau `4:5` sangat disarankan).
+Foto dan link muncul saat "Lihat detail" dibuka. Kalau kosong, tidak ditampilkan.
 
-## Cara Deploy Gratis
-Website ini adalah *pure static site* sehingga bisa langsung di-deploy gratis dalam hitungan detik ke:
-- **Vercel** / **Netlify** (drag & drop folder `rebecca-malvaroza`)
-- **GitHub Pages** (push semua file ke repo GitHub lalu aktifkan Pages)
+## Cara Ganti Foto Utama
+Timpa `assets/rebecca-portrait.jpg` dengan foto vertikal resolusi tinggi.
+
+## Cara Update di GitHub
+Upload semua file dan folder ini ke repo, timpa yang lama. GitHub Pages akan memperbarui web-nya sendiri.
+
+## Lisensi Font
+Lilita One dan Nunito (SIL Open Font License), lihat `assets/OFL.txt`.
+
+- `assets/galeri/`: foto galeri. Tambah foto baru di `data.js` bagian `gallery`.
